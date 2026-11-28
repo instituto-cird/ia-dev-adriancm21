@@ -44,10 +44,17 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). _Levels of Autono
 | Qué decisión fue propia         | Toda       |
 | Commit o PR                     |            |
 
-<!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
-
 ---
 
+| Fecha                           | 2026-11-26                                             |
+| Herramienta                     | Ninguna                                                |
+| Nivel de autonomía              | Ninguno                                                |
+| Para qué se usó                 | No se usó                                              |
+| Qué hizo la IA                  | Nada                                                   |
+| Qué hubo que corregir o rehacer | Nada                                                   |
+| Cómo se verificó                | Corriendo el script verify_setup.sh                    |
+| Qué decisión fue propia         | Ejecución de scripts y análisis de resultados          |
+| Commit o PR                     | https://github.com/instituto-cird/ia-dev-adriancm21/pull/2 |
 ## Resumen por laboratorio
 
 Al cerrar cada laboratorio se completa una fila. Al final del programa, cada participante tiene sus propios números de **autonomía** y **retrabajo**, dos métricas que aparecen en descripciones de puestos de equipos que trabajan con agentes (revisadas por el programa en 2026, uso interno).
